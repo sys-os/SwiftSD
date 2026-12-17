@@ -1,0 +1,99 @@
+(footprint "DPY2"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "f2f01ed0-b840-483f-bcae-577d52b5a09e")
+		(effects
+			(font
+				(size 0.45 0.45)
+				(thickness 0.075)
+			)
+		)
+	)
+	(property "Value" "DPY2"
+		(at 0 1 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d0b288b7-8e25-4a4e-a715-4da49e2dcd67")
+		(effects
+			(font
+				(size 0.45 0.45)
+				(thickness 0.075)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7e4b3846-6183-44c1-92b4-c0b827fcb2d8")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "214c8b04-d3f4-4b63-8c8f-fd130202bbe8")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -0.545 -0.295)
+		(end 0.545 0.295)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "99b95f44-d348-45bf-bd5b-a5589a289976")
+	)
+	(fp_rect
+		(start -0.5 -0.25)
+		(end 0.5 0.25)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "64556737-042f-46df-a5b5-139fc272122d")
+	)
+	(pad "1" smd rect
+		(at -0.35 0)
+		(size 0.3 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "04962654-87dd-4e2d-94bb-61f4d6008dcb")
+	)
+	(pad "2" smd rect
+		(at 0.35 0)
+		(size 0.3 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "53488041-3d98-406a-b613-536b06baf9fe")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/lib/models/D_SOD-882.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

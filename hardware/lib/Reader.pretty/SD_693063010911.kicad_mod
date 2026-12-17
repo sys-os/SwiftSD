@@ -1,0 +1,192 @@
+(footprint "SD_693063010911"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "MODIFIED from Würth Elektronik eiSos 693063010911. SwiftSD local lands and courtyard. Keepouts are board objects, preserve them when moving J2.")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "ee730820-6345-4634-ad5b-959ab8524213")
+		(effects
+			(font
+				(size 0.45 0.45)
+				(thickness 0.075)
+			)
+		)
+	)
+	(property "Value" "SD_693063010911"
+		(at 0 1 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "01743d9e-d665-40d7-8391-c5b6c3aafed5")
+		(effects
+			(font
+				(size 0.45 0.45)
+				(thickness 0.075)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e2bf4590-85dd-445a-896c-938ed58bc527")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2f81d30c-8d7b-485e-83e0-bec413dcf2f5")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -14.85 -14.7)
+		(end 14.85 13.2)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "6aeec217-60ef-434e-8144-670b481cfa33")
+	)
+	(fp_rect
+		(start -14.4 -14.25)
+		(end 14.4 12.75)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "0b71edac-2fdc-42f6-a916-0fd072e87ae8")
+	)
+	(pad "" np_thru_hole circle
+		(at -11.5 -10.75)
+		(size 1.6 1.6)
+		(drill 1.6)
+		(layers "*.Cu" "*.Mask")
+		(uuid "c17a3762-968c-4a67-96cd-624db2fe2f72")
+	)
+	(pad "" np_thru_hole circle
+		(at 9.5 -10.75)
+		(size 1.6 1.6)
+		(drill 1.6)
+		(layers "*.Cu" "*.Mask")
+		(uuid "d4c755d5-46a2-4dd9-b15a-5d7facb71f07")
+	)
+	(pad "1" smd rect
+		(at 6.88 -13.5)
+		(size 1 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "1cb25635-e5e2-4b9c-93ac-9621ef705855")
+	)
+	(pad "2" smd rect
+		(at 4.38 -13.5)
+		(size 1 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "c4cec3cc-df90-45e2-8784-7bbac07fd801")
+	)
+	(pad "3" smd rect
+		(at 1.88 -13.5)
+		(size 1 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "2b9eed80-306a-44cb-a75a-205cedd7ed13")
+	)
+	(pad "4" smd rect
+		(at -0.62 -13.5)
+		(size 1 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "59929cf8-6a93-461c-bdf2-8d6d7bbac304")
+	)
+	(pad "5" smd rect
+		(at -3.12 -13.5)
+		(size 1 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "c072b8e9-81cf-408a-8988-c6f443ed7d17")
+	)
+	(pad "6" smd rect
+		(at -5.62 -13.5)
+		(size 1 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "ae715fb8-9daf-4f0a-986a-9c9ed469f1ef")
+	)
+	(pad "7" smd rect
+		(at -8.12 -13.5)
+		(size 1 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "d2e3c2f1-f05e-4b12-96b2-5eb5b80437b9")
+	)
+	(pad "8" smd rect
+		(at -9.75 -13.5)
+		(size 1 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "dec1ed37-73dc-45c9-8902-d173a93e1e79")
+	)
+	(pad "9" smd rect
+		(at 9.38 -13.5)
+		(size 1 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "5e494348-01df-48f6-96e0-6dab4d8eddc2")
+	)
+	(pad "10" smd rect
+		(at -11.05 -13.5)
+		(size 0.7 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "8451bd8b-5028-4d72-886f-22bdf3fa0c32")
+	)
+	(pad "11" smd rect
+		(at -12.25 -13.5)
+		(size 0.7 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "c50a3ebc-ea77-4fc9-8520-a30c8dc28935")
+	)
+	(pad "S1" smd rect
+		(at -13.65 -11.7)
+		(size 1.5 2.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "66d2312f-9ea7-441c-a130-2dc541ee482e")
+	)
+	(pad "S2" smd rect
+		(at 11.45 -11.7)
+		(size 1.5 2.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "2ee33ff2-68d2-4aef-a296-1fb8fb80a62e")
+	)
+	(pad "S3" smd rect
+		(at 13.65 9.8)
+		(size 1.5 2.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "d489e297-1cb8-44fe-a03b-b3d2459d43fc")
+	)
+	(pad "S4" smd rect
+		(at -13.65 9.8)
+		(size 1.5 2.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "52eb0daa-5061-4ba4-8458-0e5ad4804bb3")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/lib/models/693063010911-modified.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
